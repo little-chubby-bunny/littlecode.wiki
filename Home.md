@@ -4,6 +4,7 @@
 https://soulmachine.gitbooks.io/algorithm-essentials/content/java/
 
 # 流程
+
 ## init
 ```echo "# littlecode" >> README.md
 git init
@@ -12,12 +13,16 @@ git commit -m "first commit"
 git remote add origin https://github.com/little-chubby-bunny/littlecode.git
 git push -u origin master
 ```
+
 ## feature branch (todo)
 ```
 git checkout -b tag/leetcode#-description
 git pull origin master # to sync with master
+```
 
 ## check in (in progress)
+
+```
 git add files
 git commit -m "xxxx"
 git push -u origin tag/leetcode#-description
@@ -27,7 +32,8 @@ git push -u origin tag/leetcode#-description
 1. click "New pull request" button
 2. Compare changes. base: master, compare: feature branch
 ```
-## wait for CR (检查作业)
+
+## CR approval(检查作业)
 `Code Review Comments`
 
 # 重点
