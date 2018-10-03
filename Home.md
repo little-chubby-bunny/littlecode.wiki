@@ -17,7 +17,7 @@ git push -u origin master
 ## feature branch (todo)
 ```
 git checkout -b tag/leetcode#-description
-git pull origin master # to sync with master
+git pull origin master
 ```
 
 ## check in (in progress)
