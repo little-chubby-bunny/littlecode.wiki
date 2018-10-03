@@ -1,6 +1,8 @@
+# 资源
+https://soulmachine.gitbooks.io/algorithm-essentials/content/java/
 
 
-
+# 重点
 - word search 1,2 
 - word break 1,2
 - word ladder 1,2 
