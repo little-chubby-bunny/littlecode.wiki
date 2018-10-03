@@ -12,7 +12,8 @@ https://soulmachine.gitbooks.io/algorithm-essentials/content/java/
 
 # 流程
 
-## init (only once)
+## init or clone
+### init
 ```echo "# littlecode" >> README.md
 git init
 git add README.md
@@ -20,6 +21,12 @@ git commit -m "first commit"
 git remote add origin https://github.com/little-chubby-bunny/littlecode.git
 git push -u origin master
 ```
+### clone
+```
+git clone https://github.com/little-chubby-bunny/littlecode.git`
+git pull origin master`
+```
+
 
 ## feature branch (todo)
 ```
