@@ -2,6 +2,13 @@
 
 # 资源
 https://soulmachine.gitbooks.io/algorithm-essentials/content/java/
+待添加...
+
+# 顺序
+1. 基本Tag, `Array, String, Tree, LinkedList, Math`
+2. 前150题
+3. 高频题
+4. Company Tag
 
 # 流程
 
