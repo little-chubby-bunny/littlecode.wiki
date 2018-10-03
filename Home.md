@@ -5,7 +5,7 @@ https://soulmachine.gitbooks.io/algorithm-essentials/content/java/
 
 # 流程
 
-## init
+## init (only once)
 ```echo "# littlecode" >> README.md
 git init
 git add README.md
@@ -16,7 +16,7 @@ git push -u origin master
 
 ## feature branch (todo)
 ```
-git checkout -b tag/leetcode#-description
+git checkout -b feature/branch
 git pull origin master
 ```
 
@@ -25,12 +25,12 @@ git pull origin master
 ```
 git add files
 git commit -m "xxxx"
-git push -u origin tag/leetcode#-description
+git push -u origin feature/branch
 ```
 ## create PR (交作业)
 ```
 1. click "New pull request" button
-2. Compare changes. base: master, compare: feature branch
+2. Compare changes. base: master, compare: feature/branch
 ```
 
 ## CR approval(检查作业)
